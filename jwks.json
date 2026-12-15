@@ -7,14 +7,6 @@
       "kid": "wom-key-1",
       "n": "t5H_zRqLdNoXb5B57lT-X_aafP6EOxvFCX3wqmjqNPo5k2guFs-wQId5na1Mi0PbzRECz4MRQ9xLUvygwgAe8oIyYoB0eI7iO-TgjzlRYJqrG0q61NagqOxM23I15CW6v7K_YywDdWOVBdSho7oPW5kh4hgTvf84oJXhiEuCaGAPKQS0ZpE-ah-LADVIWXMgml7KhXAd4k1_IoocS1vmqHqBr2MGt7vSetfAOVwwcfYO49AE0iSlJfG5iX8wXtUtgFDqvsf3srVJABSaam8emwQ5V6tk7L2iSNl554G-wAw_CgvvhCNx1WG7knHt1McxfKDckc9J32qKDLnqfSPtSQ",
       "e": "AQAB"
-    },
-    {
-      "kty": "RSA",
-      "use": "sig",
-      "alg": "RS256",
-      "kid": "wom-key-2",
-      "n": "rcGhIkvj6s1blFLDS3vLi2rNW-Q5D9P2mpdx5Prta3Ka_rDlxvsKDuO5EkJ5APjRONecg63w6NsZk-UAM8tM2lqlMI5ABKAbOrQqBLCM6gIIrlqOqHl8c4mYVe8qjDmCItFz1MZWtZ1jpzS5Fkd9wQfgQSfWoieHtu7_nMP_XK0gcX_S22DiRjqXEIxElEty9oEuTZhynmg52Obkz60rzHTOYUSOPj759Umgj1rAXJ9Irhd0aYva2azTsLFcqeIUBn1W4w1ykp6N6UVQOZyGJa7EFQuNpy-YajfLGkmYs5NzKXuh-uorQkPkpeDVn0Q69XwC6zCOaEAA-0i41AwjjQ",
-      "e": "AQAB"
     }
   ]
 }
